@@ -1,0 +1,5 @@
+streamlit>=1.38,<2
+requests>=2.31
+pandas>=2.1
+plotly>=5.20
+jdatetime>=4.1
